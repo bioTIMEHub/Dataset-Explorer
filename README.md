@@ -2,7 +2,7 @@
 # Dataset Explorer for BioTIME
 ### An interactive Shiny app to visually show the time-series datasets in the BioTIME database  
 **Author** Cher Chow  
-**Contact** fycc1 at st-andrews.ac.uk or through GitHub.  
+**Contact** cherchow [at] proton.me or through GitHub.  
 
 ## Requirements
 This app is not yet published or hosted on a server, so this will only run if you open this from RStudio and run it locally from your computer.
